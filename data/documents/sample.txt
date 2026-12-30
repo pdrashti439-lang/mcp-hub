@@ -1,0 +1,13 @@
+MCP Hub Project Documentation
+
+MCP stands for Model Context Protocol.
+
+MCP allows AI applications to connect with external tools and data sources.
+
+An MCP server provides tools that an AI client can discover and execute.
+
+The Docs MCP Server allows users to search information from uploaded documents.
+
+Document security is important. The server should only access files inside its approved documents folder.
+
+The application should validate file types, restrict file sizes, and prevent unauthorized file access.

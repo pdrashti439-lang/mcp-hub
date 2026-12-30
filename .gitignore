@@ -1,0 +1,27 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node and frontend builds
+node_modules/
+dist/
+build/
+
+# Private backups
+backups/
+
+# Logs and operating system files
+.DS_Store
+*.log
+
+# Temporary source backups
+*.backup

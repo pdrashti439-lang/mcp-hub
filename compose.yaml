@@ -1,0 +1,23 @@
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: mcp-hub-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: mcp_hub
+      POSTGRES_USER: mcp_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5434:5432"
+    volumes:
+      - mcp_hub_pgdata:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mcp_user -d mcp_hub"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  mcp_hub_pgdata:

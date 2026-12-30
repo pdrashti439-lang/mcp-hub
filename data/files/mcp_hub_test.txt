@@ -1,0 +1,6 @@
+MCP Hub Testing Document
+
+The MCP Hub project connects AI agents with external tools.
+The Files MCP server supports reading and searching approved files.
+File security prevents access outside the approved folder.
+The project includes Calculator, Docs, Database, GitHub, and Files MCP servers.
